@@ -1,0 +1,32 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Unity auto-generated metadata (keep .meta files for tracked assets only)
+*.pidb
+*.booproj
+*.svd
+*.userprefs
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.unityproj
+*.DS_Store
+
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+
+# OS
+Thumbs.db
+Desktop.ini
